@@ -58,7 +58,7 @@ Leadership at a commercial bank saw churn, fraud and lending delays hit the boar
 [**View the Excel Board Pack →**](https://github.com/sumayamateen/Nexus-Financial-Services-Analytics/tree/main/Excel)
 
 
-### FlowRoute Logistics: Operational Data Analysis
+### logistics-delivery-performance-analysis
 **SQL · PostgreSQL · Power BI · Excel** | Business simulation (DataSimHQ), 1.8M shipments, 8 hubs
 
 A delivery company could not tell whether rising complaints came from a bad hub, delivery failures, financial leakage or inaccurate reports. I tested each explanation and corrected four misleading system figures.
