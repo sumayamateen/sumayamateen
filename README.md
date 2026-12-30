@@ -44,7 +44,7 @@ The Chief Commercial Officer needed to present the true state of the business to
 [**View the Project Repository →**](https://github.com/sumayamateen/Kilele-Mobile-Analytics)
 
 
-### Nexus Financial Services: Banking Risk, Fraud & Churn Analysis
+### Bank Customer Churn and Fraud Analysis
 **SQL · PostgreSQL · Power BI · Excel** | Business simulation (DataSimHQ), commercial bank, 40+ branches
 
 Leadership at a commercial bank saw churn, fraud and lending delays hit the board pack at once, with no clear cause. I investigated each issue separately, then connected the evidence across them to find what was driving the decline.
