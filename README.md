@@ -37,6 +37,10 @@ I check whether reported numbers can be trusted, then turn them into dashboards 
 
 ---
 
+### [Retail Promotion Performance Analysis](https://github.com/sumayamateen/retail-promotion-performance-analysis)
+**MySQL · Power BI** | 50 stores: 
+- Compared five promotion types; BOGOF added 157K units, while 25% OFF reduced sales.
+
 ## More projects
 
 | Project | What I did | Tools |
