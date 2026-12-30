@@ -29,7 +29,7 @@ I am a data analyst who solves business problems with SQL, Power BI and Excel. I
 
 ## ⭐ Featured project
 
-### Kilele Mobile: Board-Level Strategy & Data Audit
+### Telecom Business Performance Analysis
 **SQL · PostgreSQL · Power BI · Excel** | Business simulation (DataSimHQ), Kenyan telecom operator (~11M subscribers)
 
 The Chief Commercial Officer needed to present the true state of the business to the Board of Directors. I audited the metrics and built a 6-page interactive dashboard, uncovering five hidden business crises.
