@@ -42,7 +42,7 @@ I check whether reported numbers can be trusted, then turn them into dashboards 
 | Project | What I did | Tools |
 |---|---|---|
 | [Credit Risk EDA](https://github.com/sumayamateen/Credit-Risk-Prediction) | Explored default patterns in 307K loan applications | Python · Pandas |
-| [Marketing Campaign Analysis](https://github.com/sumayamateen/Digital-Marketing-Campaign-Analysis) | Compared Facebook and AdWords conversions with hypothesis testing | Excel · Statistics |
+| [Facebook vs AdWords Campaign Analysis](https://github.com/sumayamateen/Digital-Marketing-Campaign-Analysis) | Compared Facebook and AdWords conversions with hypothesis testing | Excel · Statistics |
 
 ---
 
